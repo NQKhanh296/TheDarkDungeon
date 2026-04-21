@@ -1,0 +1,25 @@
+# Dungeon room rules (v1)
+
+## Grid
+- Rooms live on a 2D integer grid: Vector2Int (x,y)
+- One room per cell
+
+## Doors
+- Each room can have up to 4 doors: N, E, S, W
+- Doors connect only to adjacent grid cells (N=(0,1), E=(1,0), S=(0,-1), W=(-1,0))
+
+## Content
+- Rooms are prefabs (no tile carving)
+- Exactly 1 Start room
+- Exactly 1 Boss room (chosen later)
+- (Optional later) Treasure, Shop, etc.
+
+## Constraints
+- A door on one room must match a door on the neighbor (bidirectional)
+- No overlapping rooms
+
+Room size: 30x20
+North: (0, +11) (8,2)
+South: (0, -11) (8,2)
+West: (-16, 0) (2,8)
+East: (+16, 0) (2,8)

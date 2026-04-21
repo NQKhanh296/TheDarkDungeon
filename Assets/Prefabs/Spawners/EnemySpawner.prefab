@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5743459035451771046
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4678528929745352049}
+  - component: {fileID: 6071143656269430259}
+  m_Layer: 0
+  m_Name: EnemySpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4678528929745352049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5743459035451771046}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6071143656269430259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5743459035451771046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b500f87e03fcab74fb78df047064b117, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyPrefabs:
+  - {fileID: 5243668520445633871, guid: 676ab367cd9c95e4897fcb45a48ddf91, type: 3}
+  - {fileID: 5243668520445633871, guid: 5bc7c6686d01ac243962533ea3633db6, type: 3}
+  - {fileID: 5243668520445633871, guid: de7aa5a1f0ce8e34eabb230b0bf4c34f, type: 3}
+  - {fileID: 5243668520445633871, guid: 70a87264752c18f40a0ead184abf5901, type: 3}
+  - {fileID: 5243668520445633871, guid: b62ed835006ebb146ad9e1674c72c291, type: 3}
+  - {fileID: 5243668520445633871, guid: bd89acadf7c2ba14e9d844c711b69973, type: 3}
+  - {fileID: 5243668520445633871, guid: f6e4f94e3e433d64891556dae98e97f4, type: 3}
+  weightedEnemyPrefabs:
+  - enemyPrefab: {fileID: 5243668520445633871, guid: de7aa5a1f0ce8e34eabb230b0bf4c34f, type: 3}
+    weight: 1
+  - enemyPrefab: {fileID: 5243668520445633871, guid: 676ab367cd9c95e4897fcb45a48ddf91, type: 3}
+    weight: 1
+  - enemyPrefab: {fileID: 5243668520445633871, guid: 70a87264752c18f40a0ead184abf5901, type: 3}
+    weight: 1
+  - enemyPrefab: {fileID: 5243668520445633871, guid: 5bc7c6686d01ac243962533ea3633db6, type: 3}
+    weight: 1
+  - enemyPrefab: {fileID: 5243668520445633871, guid: b62ed835006ebb146ad9e1674c72c291, type: 3}
+    weight: 1
+  - enemyPrefab: {fileID: 5243668520445633871, guid: bd89acadf7c2ba14e9d844c711b69973, type: 3}
+    weight: 1
+  - enemyPrefab: {fileID: 5243668520445633871, guid: f6e4f94e3e433d64891556dae98e97f4, type: 3}
+    weight: 1
+  weightedWeaponPrefabs:
+  - weaponPrefab: {fileID: 3350412576086440577, guid: 2d8c9c23dc98442b9f0d4f3b6032b730, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 1284550358987995129, guid: 6b483f23da302be41853e7d853f09dad, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3115177965477095480, guid: 331f0b605a290b74797d12f0b02dad8e, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3350412576086440577, guid: 9b63fda1af34cc64cb8ee139a42f1619, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 1284550358987995129, guid: 845d6f3bdceef20478dba212a01b4f97, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 1284550358987995129, guid: d271e867107fbdf419a1241dd736c780, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 1284550358987995129, guid: 582c63fb20ab3254a928c65aa68ff229, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3736989949370994975, guid: 8c3cbc42badd45aab3b274337e6c646c, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 5591609721643299274, guid: ca65fb4ef2c94de99fd0c4e01cb9a80d, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3350412576086440577, guid: 5a7b9c0d1e2f30415263748596a7b8c9, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3736989949370994975, guid: 788e8718e9d54a6aaeed5a232f812676, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3736989949370994975, guid: 22ff3ddce5304cf1ad6e69639dba90d4, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 1284550358987995129, guid: f2b0470980dd4e03a8313ce9eb51c18b, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3736989949370994975, guid: e740f22b01b3489ca46c6ca8f0da2b53, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 4137783412131494057, guid: da9491306d6b452bb0b9f4fe6d86b744, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3736989949370994975, guid: ea7b9f48c5974039900980e2a1f39a8a, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3350412576086440577, guid: 4f9c1b2a3d4e5f60718293a4b5c6d7e8, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 3115177965477095480, guid: 3cdc49997d67ad84b838615749e454fa, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 1284550358987995129, guid: 0dbb3e564a8a5174e8538bf085bf1568, type: 3}
+    weight: 1
+  - weaponPrefab: {fileID: 5591609721643299274, guid: 4d69b87c73590a64fb86b41cf06cda89, type: 3}
+    weight: 1
+  spawnPoints:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  spawnOnStart: 1
+  parentSpawnedEnemiesToThisSpawner: 1

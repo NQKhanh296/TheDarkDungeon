@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d632c0e94efc61f43a3ba036782b969c, type: 3}
+  m_Name: New Room Set
+  m_EditorClassIdentifier: 
+  playerRoomPrefab: {fileID: 4722590896786074096, guid: 86f267ffced3ab04aac4fbda48da8823, type: 3}
+  portalRoomPrefab: {fileID: 8027470811402912066, guid: 4ebefd2c09e296448b890db37d616134, type: 3}
+  spawnBoss: 0
+  bossRoomPrefab: {fileID: -3854939946111134405, guid: 0d0165c66c25956468bded9f6c2126f5, type: 3}
+  enemyRoomPrefabs:
+  - {fileID: 1301799246422945585, guid: 93de834497bed544c91dd6b5f3dc5206, type: 3}
+  - {fileID: 1301799246422945585, guid: 90e3466256224af4c8f757b8f1af591b, type: 3}
+  - {fileID: 1301799246422945585, guid: 2beac2705274e3d429629dbd802d5fad, type: 3}
+  itemRoomPrefabs:
+  - {fileID: 7595855660698528515, guid: 6122b3558d4047b488a81dad13e2e547, type: 3}
+  minEnemyRooms: 3
+  maxEnemyRooms: 5
+  minItemRooms: 3
+  maxItemRooms: 5

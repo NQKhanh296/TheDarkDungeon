@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91e3c7b4f1a2465a9d2c4e8b7f6a1c23, type: 3}
+  m_Name: LootCatalog
+  m_EditorClassIdentifier: 
+  enemyBaseDropChance: 0.483
+  enemyWeaponDropWeight: 0.6
+  enemyHealthPotionWeight: 0.6
+  enemyManaPotionWeight: 0.6
+  enemyPowerPotionWeight: 0.35
+  enemyHealthPotionHeal: 120
+  enemyManaPotionRestore: 120
+  enemyPowerPotionDamageBuff: 5
+  enemyPowerPotionAttackSpeedBuff: 0.75
+  healthPotionPrefab: {fileID: 1123882127544268338, guid: 6b8c0d1e2f30415263748596a7b8c9d0, type: 3}
+  healthPotionWeight: 0.8
+  manaPotionPrefab: {fileID: 1123882127544268338, guid: 7c9d0e1f2031425364758697a8b9c0d1, type: 3}
+  manaPotionWeight: 0.8
+  powerPotionPrefab: {fileID: 1123882127544268338, guid: 8d0e1f2031425364758697a8b9c0d1e2, type: 3}
+  powerPotionWeight: 0.35
